@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acme Corporation - Contact Us</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+          "Helvetica", "Arial", sans-serif;
+        line-height: 1.6;
+        color: #333;
+      }
+
+      /* Header Styles */
+      .header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 0.5rem 0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .header-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 1.3rem;
+        font-weight: bold;
+        text-decoration: none;
+        color: white;
+      }
+
+      .nav {
+        display: flex;
+        gap: 1.5rem;
+        list-style: none;
+      }
+
+      .nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.9rem;
+        transition: opacity 0.3s;
+      }
+
+      .nav a:hover {
+        opacity: 0.8;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 2rem 2rem;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+        opacity: 0.9;
+      }
+
+      /* Main Content */
+      .container {
+        max-width: 800px;
+        margin: 3rem auto;
+        padding: 0 2rem;
+      }
+
+      .content-section {
+        background: white;
+        border-radius: 8px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .content-section h2 {
+        color: #667eea;
+        margin-bottom: 1rem;
+      }
+
+      .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin-top: 2rem;
+      }
+
+      .info-card {
+        padding: 1rem;
+        background: #f8f9fa;
+        border-radius: 6px;
+      }
+
+      .info-card h3 {
+        color: #667eea;
+        margin-bottom: 0.5rem;
+        font-size: 1rem;
+      }
+
+      .info-card p {
+        font-size: 0.9rem;
+        color: #666;
+      }
+
+      /* Footer */
+      .footer {
+        background: #2d3748;
+        color: white;
+        padding: 2rem;
+        text-align: center;
+        margin-top: 4rem;
+      }
+
+      .footer p {
+        opacity: 0.8;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .header-content {
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        .nav {
+          gap: 1rem;
+        }
+
+        .hero h1 {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <a href="#" class="logo">🚀 Acme Corporation</a>
+        <nav>
+          <ul class="nav">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Get In Touch With Us</h1>
+      <p>
+        We'd love to hear from you. Send us a message and we'll respond as soon
+        as possible.
+      </p>
+    </section>
+    <div class="content-section">
+      <h2>Send Us a Message</h2>
+      <p style="margin-bottom: 1.5rem">
+        Fill out the form below and our team will get back to you within 24
+        hours.
+      </p>
+    </div>
+    <div class="container">
+      <!-- Contact Information -->
+      <div class="content-section">
+        <h2>Contact Information</h2>
+        <p>
+          Have questions? We're here to help! Reach out to us through any of the
+          following channels:
+        </p>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>📧 Email</h3>
+            <p>support@acmecorp.com</p>
+          </div>
+          <div class="info-card">
+            <h3>📞 Phone</h3>
+            <p>+1 (555) 123-4567</p>
+          </div>
+          <div class="info-card">
+            <h3>📍 Address</h3>
+            <p>123 Business St, Suite 100<br />New York, NY 10001</p>
+          </div>
+          <div class="info-card">
+            <h3>⏰ Hours</h3>
+            <p>Mon-Fri: 9AM - 6PM EST</p>
+          </div>
+        </div>
+      </div>
+
+<!-- Hizo Form Widget - lead contact form -->
+<div id="hizo-form-container-9"></div>
+<script src="https://captainsloghizodev.coolkaru.com/widget/hizo-form-widget.js"></script>
+<script>
+  new HizoFormWidget({
+    formId: 9,
+    containerId: 'hizo-form-container-9',
+    apiUrl: 'https://captainsloghizodev-api.coolkaru.com/api',
+    language: 'en', // 'en' or 'fr'
+    onSubmitSuccess: function(result, data) {
+      // Add your custom success handling here
+    },
+    onSubmitError: function(error, data) {
+      console.error('Form submission failed:', error);
+      // Add your custom error handling here
+    }
+  });
+</script> 
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Acme Corporation. All rights reserved.</p>
+      <p style="margin-top: 0.5rem; font-size: 0.9rem">
+        Built with ❤️ using Hizo Form Widget
+      </p>
+    </footer>
+  </body>
+</html>
